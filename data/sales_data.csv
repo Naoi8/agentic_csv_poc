@@ -1,0 +1,101 @@
+Date,Category,Product,Revenue_USD,Units_Sold,Region
+2024-12-09,Electronics,Laptop,137.55,9,North
+2024-10-14,Toys,Lego Set,35.26,6,South
+2024-10-01,Clothing,Jacket,289.4,46,West
+2024-10-09,Clothing,Jeans,408.53,1,South
+2024-05-05,Sports,Dumbbells,123.35,49,East
+2024-07-04,Electronics,Laptop,192.31,23,East
+2024-08-18,Electronics,Headphones,79.92,25,North
+2024-11-20,Toys,Doll,445.02,24,South
+2024-11-08,Electronics,Laptop,391.07,6,South
+2024-05-15,Electronics,Smartphone,325.13,24,South
+2024-04-22,Home,Chair,148.15,44,North
+2024-03-18,Toys,Puzzle,369.98,11,West
+2024-11-23,Sports,Dumbbells,287.34,44,East
+2024-01-26,Electronics,Laptop,171.42,18,North
+2024-12-11,Clothing,Jacket,,32,West
+2024-05-05,Sports,Yoga Mat,138.38,36,East
+2024-10-13,Toys,Doll,193.76,9,West
+2024-02-05,Electronics,Laptop,321.17,44,West
+2024-07-13,Toys,Lego Set,306.03,30,East
+2024-11-24,Toys,Lego Set,74.98,35,East
+2024-05-14,Home,Lamp,95.92,1,East
+2024-09-04,Toys,Lego Set,437.85,20,South
+2024-03-18,Clothing,Jeans,-145.08,34,North
+2024-08-01,Toys,Doll,73.7,24,East
+2024-04-19,Clothing,T-Shirt,474.54,6,West
+2024-03-05,Electronics,Headphones,336.68,36,South
+2024-10-14,Home,Table,482.89,35,South
+2024-11-21,Home,Chair,,34,West
+2024-04-03,Electronics,Laptop,182.28,38,South
+2024-01-03,Toys,Lego Set,359.76,4,South
+2024-06-03,Electronics,Laptop,266.79,18,West
+2024-03-24,Clothing,Jacket,469.05,37,West
+2024-07-07,Clothing,Jeans,65.28,43,West
+2024-07-15,Home,Chair,434.64,4,North
+2024-12-11,Electronics,Smartphone,-123.15,7,South
+2024-09-15,Clothing,T-Shirt,87.29,12,East
+2024-02-15,Sports,Yoga Mat,407.85,36,North
+2024-09-27,Electronics,Headphones,27.08,6,South
+2024-08-16,Clothing,Jeans,122.6,26,North
+2024-01-13,Clothing,Jeans,147.3,30,East
+2024-12-26,Sports,Bicycle,286.77,46,West
+2024-05-07,Clothing,T-Shirt,484.98,38,North
+2024-01-19,Home,Lamp,248.86,34,South
+2024-02-28,Electronics,Headphones,109.2,39,North
+2024-02-19,Clothing,Jeans,138.18,39,North
+2024-07-22,Toys,Lego Set,300.16,34,East
+2024-11-23,Home,Lamp,170.81,17,West
+2024-11-10,Clothing,Jacket,239.47,49,North
+2024-10-19,Electronics,Smartphone,498.13,5,South
+2024-03-12,Toys,Doll,-192.93,16,East
+2024-08-27,Home,Lamp,280.74,20,North
+2024-11-04,Toys,Doll,470.69,9,East
+2024-12-18,Electronics,Laptop,94.61,19,South
+2024-11-21,Home,Lamp,429.4,33,West
+2024-02-21,Home,Lamp,223.32,18,North
+2024-03-21,Electronics,Smartphone,490.3,11,West
+2024-07-18,Toys,Puzzle,24.64,5,South
+2024-06-19,Toys,Lego Set,285.21,28,South
+2024-06-26,Electronics,Smartphone,486.65,3,East
+2024-04-22,Clothing,Jacket,,50,West
+2024-03-08,Toys,Puzzle,435.01,12,West
+2024-12-11,Electronics,Laptop,395.55,27,South
+2024-12-04,Home,Lamp,203.62,3,West
+2024-08-12,Clothing,T-Shirt,166.49,15,South
+2024-04-13,Electronics,Headphones,177.57,5,East
+2024-09-13,Home,Table,346.17,35,East
+2024-05-06,Electronics,Laptop,298.68,17,North
+2024-07-12,Electronics,Headphones,369.7,21,West
+2024-02-13,Toys,Puzzle,451.76,13,East
+2024-07-01,Electronics,Headphones,269.56,35,South
+2024-02-22,Home,Chair,461.97,40,East
+2024-05-17,Electronics,Headphones,168.46,27,East
+2024-05-18,Sports,Bicycle,,27,West
+2024-10-10,Clothing,Jacket,214.92,1,East
+2024-07-26,Home,Lamp,298.39,42,East
+2024-08-22,Sports,Dumbbells,122.58,31,South
+2024-09-22,Electronics,Smartphone,323.81,22,North
+2024-05-08,Clothing,Jacket,407.15,10,North
+2024-08-20,Electronics,Laptop,427.87,5,West
+2024-10-07,Sports,Bicycle,364.81,25,West
+2024-03-21,Sports,Yoga Mat,350.06,49,North
+2024-03-26,Sports,Yoga Mat,479.82,34,West
+2024-04-28,Electronics,Headphones,78.25,9,West
+2024-10-11,Toys,Puzzle,476.02,29,West
+2024-03-24,Toys,Doll,433.52,29,East
+2024-05-25,Clothing,Jacket,,32,South
+2024-02-23,Home,Chair,157.15,18,East
+2024-02-05,Home,Table,92.4,25,South
+2024-07-14,Clothing,T-Shirt,178.82,30,West
+2024-07-13,Electronics,Laptop,,38,North
+2024-08-01,Toys,Doll,472.52,20,West
+2024-12-24,Sports,Bicycle,282.14,39,South
+2024-05-14,Sports,Yoga Mat,253.11,25,East
+2024-03-27,Sports,Bicycle,244.35,9,North
+2024-10-22,Sports,Bicycle,33.01,42,West
+2024-03-02,Clothing,Jeans,144.88,21,South
+2024-06-25,Sports,Dumbbells,442.23,18,West
+2024-08-01,Home,Lamp,379.53,4,East
+2024-02-25,Clothing,Jacket,479.5,3,North
+2024-01-20,Clothing,T-Shirt,93.14,9,West
